@@ -107,6 +107,7 @@ Community list of startups working with AI for audio and music tech
 - [hoopr](https://www.hoopr.ai) - Find the best music, tell better stories, grow your audience. AI-powered engine that helps find the right soundtrack.
 - [Pex](https://www.pex.com) - Music identification and copyright compliance. Audio fingerprinting, cover song identification in large scale.
 - [SONOTELLER](https://sonoteller.ai) - AI music analysis including song lyrics summarization, themes extraction and musical features.
+- [Music AI Analyzer](https://musicaianalyzer.com) - Browser-based BPM, musical key, and Camelot Wheel analyzer with AI style breakdown and prompt generation for Suno, Udio, ACE Music v1 Flash, and other open-source AI music models.
 
 ## Health & Wellbeing
 
